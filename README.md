@@ -6,9 +6,9 @@ Data Scientist / Analyst, comfortable in ML Engineer territory with hands-on exp
 
 **Languages:** Python, SQL  
 **ML / DL:** scikit-learn, XGBoost, TensorFlow / Keras, PyTorch, PEFT / LoRA, Opacus  
-**NLP / GenAI:** LangChain, Hugging Face Transformers, sentence-transformers, ChromaDB, Mistral family  
+**NLP / GenAI:** LangChain, Hugging Face Transformers, sentence-transformers, ChromaDB, Mistral-7B, llama.cpp  
 **Data & Analytics:** Pandas, NumPy, SciPy, statsmodels, Matplotlib, Seaborn  
-**MLOps / Deployment:** Flask, Docker, Hugging Face Spaces, joblib, REST APIs  
+**MLOps / Deployment:** Flask, Docker, Hugging Face Hub & Spaces, joblib, REST APIs  
 **Other:** Git, Jupyter, A/B testing, hypothesis testing, feature engineering, imbalanced-data techniques (SMOTE)  
 
 ## 🚀 Featured Projects
@@ -25,7 +25,7 @@ Data Scientist / Analyst, comfortable in ML Engineer territory with hands-on exp
 | [⛑️ HelmNet — Helmet Detection CNN](https://github.com/ADESHINAAJ/helmet-detection-cnn) | Transfer learning with VGG-16 + data augmentation for workplace-safety image classification | TensorFlow, Keras, OpenCV |
 | [⛑️ Helmet Detection — Advanced CV](https://github.com/ADESHINAAJ/helmet-detection-advanced-cv) | Two-stage safety pipeline: YOLOv5s person detection + ResNet50/MLP head with augmentation; 98% val F1, 100% recall | PyTorch, TensorFlow, Ultralytics YOLO |
 | [🛒 SuperKart Sales Forecasting (MLOps)](https://github.com/ADESHINAAJ/superkart-sales-forecasting-mlops) | Tuned Gradient Boosting Regressor (R² ≈ 0.85, MAPE ≈ 12%) served via Flask REST API + Streamlit UI on two Hugging Face Docker Spaces | sklearn, Flask, Streamlit, Docker |
-| [🩺 Medical RAG Assistant](https://github.com/ADESHINAAJ/medical-rag-assistant) | Retrieval-Augmented Generation over 8K medical chunks; similarity and MMR retrieval compared, with Mistral-7B | LangChain, Transformers, ChromaDB |
+| [🩺 Medical RAG Assistant](https://github.com/ADESHINAAJ/medical-rag-assistant) | Retrieval-augmented question answering over a 4,114-page medical reference with Mistral-7B; similarity and MMR retrieval compared, with cited answers | LangChain, llama.cpp, Sentence Transformers, ChromaDB |
 | [📚 Data Science Portfolio (Foundations)](https://github.com/ADESHINAAJ/data-science-portfolio) | Six foundation projects: EDA, A/B testing, regression, ensembles, clustering, classification | Pandas, sklearn, statsmodels |
 
 ## 📫 Reach me
