@@ -16,6 +16,7 @@ Data Scientist / Analyst, comfortable in ML Engineer territory with hands-on exp
 | Project | What it shows | Stack |
 |---|---|---|
 | [🍽️ NutriScan — CV Capstone](https://github.com/ADESHINAAJ/nutriscan-cv-capstone) | Two-stage vision pipeline (YOLOv8s object detection + DenseNet121/ResNet50/EfficientNet/MobileNet bake-off) turning unannotated food photos into named dishes; 80% top-1 / 93% top-3 accuracy across 17 classes | PyTorch, Ultralytics YOLO, ONNX |
+| [🧠 Applied Deep Learning Research](https://github.com/ADESHINAAJ/Applied-Deep-Learning-Research) | Ten MSc projects, from back-propagation in NumPy to federated learning: 96.5% on CIFAR-10 with fine-tuned EfficientNetB0, 38 generative models compared, and a diagnosed privacy failure in federated LoRA | TensorFlow, PyTorch, PEFT, Opacus, ChromaDB |
 | [🚗 New Wheels SQL Analytics](https://github.com/ADESHINAAJ/new-wheels-sql-analysis) | CEO-grade quarterly report from a 4-table relational warehouse — CTEs, `RANK`/`LAG` window functions, and conditional aggregation across 10 business questions | MySQL, SQL |
 | [🏨 INN Hotels Cancellation Prediction](https://github.com/ADESHINAAJ/inn-hotels-cancellation-prediction) | Decision-tree classification with cost-complexity pruning on 36K bookings (32.8% cancellation rate) | scikit-learn, Pandas |
 | [🏨 INN Hotels — Advanced ML](https://github.com/ADESHINAAJ/inn-hotels-advanced-ml) | Same cancellation problem, redone as a 3-family bake-off: KNN across K values, Gaussian Naive Bayes, and SVM tuned across 6+ kernel/gamma/C combinations | scikit-learn |
